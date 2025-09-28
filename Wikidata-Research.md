@@ -2,6 +2,8 @@ For this study, I wrote a prompt to ChatGPT and followed it. (Here is my prompt:
 
 First of all, it explained Wikidata to me. Apparently, Wikidata is an open knowledge base that stores structured data used by Wikipedia. I wanted to try querying it via Wikipedia API and SPARQL endpoint. 
 
+# Wikpedia API
+
  I started with this very basic API call to get information about Author Douglas Adams.
 
 ```python
@@ -93,7 +95,7 @@ print(entity["descriptions"]["en"]["value"])  # description
 with open("douglas_adams.txt", "w", encoding="utf-8") as f:
     f.write(json.dumps(data, indent=4, ensure_ascii=False))
 ```
-### It worked!
+**It worked!**
 
 I examined the *claims* in the data. Using the List of Properties (https://www.wikidata.org/wiki/Wikidata:List_of_properties) I looked up several of them. For example, property P31 ("instance of") has the value Q5, this means that Douglas Adams is classified as a human and references from multiple national libraries confirming this. Here is a small snippet of the data:
 
