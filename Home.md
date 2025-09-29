@@ -1,4 +1,4 @@
-# SWE-573 Course Project Wiki by Eylül Erdinç
+**SWE-573 Course Project Wiki by Eylül Erdinç**
 
 
 ## Labels
