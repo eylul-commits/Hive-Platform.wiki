@@ -6,7 +6,7 @@
 ### **api** (grey)  
 **Working with APIs**  
 - For tasks and issues related to integrating or debugging APIs.  
-- **Color meaning:** Grey is neutral, used here for technical integration tasks.  
+- Grey is neutral, used here for technical integration tasks.  
 
 ---
 
@@ -14,7 +14,7 @@
 **Something isn't working**  
 - Used to track broken functionality and unexpected behavior.  
 - Helps prioritize fixes.  
-- **Color meaning:** Red signals urgency.  
+- Red signals urgency.  
 
 ---
 
@@ -22,7 +22,7 @@
 **Writing down research notes and learnings**  
 - Covers tasks related to writing, updating or improving docs.  
 - Includes explanations, tutorials and research logs.  
-- **Color meaning:** Blue represents clarity and structured information.  
+- Blue represents clarity and structured information.  
 
 ---
 
@@ -30,7 +30,7 @@
 **Further information is requested**  
 - When clarification or details are needed.  
 - Often used to request feedback or raise uncertainty.  
-- **Color meaning:** Pink is softer, highlighting open-ended questions.  
+- Pink is softer, highlighting open-ended questions.  
 
 ---
 
@@ -38,7 +38,7 @@
 **Studying a topic**  
 - Used for exploratory work or experiments.  
 - Captures progress and findings from investigations.  
-- **Color meaning:** Green represents growth and learning.  
+- Green represents growth and learning.  
 
 ---
 
