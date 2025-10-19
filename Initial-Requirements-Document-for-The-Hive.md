@@ -29,6 +29,6 @@
 ### Non-Functional Requirements
 
 - Simple and clean interface.
-- Filter queries should return results in 2 seconds.
+- Filter queries should return results in 3 seconds.
 - All data must be sent using HTTPS.
 - User authentication must be protected against brute-force attacks.
