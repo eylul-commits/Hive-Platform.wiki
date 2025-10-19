@@ -1,4 +1,4 @@
-# SOFTWARE REQUIREMENTS SPECIFICATION (SRS)
+# Software Requirements Specification (SRS)
 
 **Project:** The Hive: A Community-Oriented Service Offering Platform  
 **Version:** 1.0  
