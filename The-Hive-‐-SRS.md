@@ -56,6 +56,7 @@ The Hive is a web-based standalone application designed as an open community pla
 - Admin Panel for community oversight, incident reporting, and user moderation  
 - Rating and comment system for completed exchanges  
 - Badge system recognizing engagement levels  
+- Community forum (The Commons) for open discussions, idea sharing, and collaboration beyond individual Offers and Requests.
 
 ### 2.3 User Characteristics
 - **Community Members:** General users, non-technical people. They can offer or request services.  
