@@ -1,6 +1,6 @@
 ## Swagger UI
 
-I used Swagger UI as the primary tool to design and document the REST API structure. I then created a docs folder to host and display the API documentation using GitHub Pages. The backend design was based on the database schema I had previously created. The API documentation can be accessed at the following link: [The Hive Community Service API](https://eylul-commits.github.io/swe-573/#/).
+I used Swagger UI as the primary tool to design and document the REST API structure. I then created a docs folder to host and display the API documentation using GitHub Pages. The backend design was based on the database schema I had previously created. The API documentation can be accessed at the following link: [The Hive Community Service API](https://eylul-commits.github.io/swe-573/#/). The OpenAPI (YAML) specification file is also available directly from the docs root: https://github.com/eylul-commits/swe-573/tree/main/docs
 
 The screenshots below are taken from Swagger UI, showing the API endpoints and overall backend structure. The detailed API documentation is not included here, as it can be accessed through the provided link.
 
