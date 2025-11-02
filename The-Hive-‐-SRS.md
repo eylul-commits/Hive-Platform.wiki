@@ -7,7 +7,7 @@
 
 ---
 
-## 1. INTRODUCTION
+## 1. Introduction
 
 ### 1.1 Purpose
 The purpose of this SRS is to define the requirements for The Hive, a community-oriented, open-source service exchange platform. It specifies the system’s functionality, user roles, constraints, and interfaces to guide design, development, and validation. This document is intended for developers and community moderators.
@@ -40,7 +40,7 @@ This document proceeds with Section 2, which provides a general overview of the 
 
 ---
 
-## 2. OVERALL DESCRIPTION
+## 2. Overall Description
 
 ### 2.1 Product Perspective
 The Hive is a web-based standalone application designed as an open community platform. It connects individuals through an interactive Service Map where users post their offers and requests. It integrates with Wikidata for semantic tagging and includes an Admin Panel for moderation. The system depends on internet connectivity and web browsers.
@@ -87,7 +87,7 @@ The Hive is a web-based standalone application designed as an open community pla
 
 ---
 
-## 3. SPECIFIC REQUIREMENTS
+## 3. Specific Requirements
 
 ### 3.1 Functional Requirements
 
@@ -189,7 +189,7 @@ The Hive is a web-based standalone application designed as an open community pla
 | Portability | The platform shall run on Windows, Linux, and macOS browsers. |
 
 ### 3.4 Database Requirements
-Add this later!
+Database Schema -> https://github.com/eylul-commits/swe-573/wiki/The-Hive-‐-Database-Schema
 
 ### 3.5 Design Constraints
 - **Backend:** The backend implementation must use either Python (Django REST Framework) or Java (Spring Boot).  
@@ -200,7 +200,7 @@ Add this later!
 
 ---
 
-## 4. APPENDICES
+## 4. Appendices
 
 ### 4.1 Glossary
 
