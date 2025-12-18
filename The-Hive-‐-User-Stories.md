@@ -31,7 +31,6 @@ Selin Keskin is a university student living in Etiler. She is studying Mechanica
 
 <img width="824" height="750" alt="8" src="https://github.com/user-attachments/assets/79dcf079-3993-48b0-a971-32a8f968fe75" />
 
-**TO-DO:** browse scenario from main page
 
 ---
 
