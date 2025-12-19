@@ -172,7 +172,7 @@ Your TimeBank balance is displayed in multiple locations:
 
 ### 5.4 Tags
 
-Tags help users discover your services. Select from predefined semantic tags such as:
+Tags help users discover your services. Select from predefined tags such as:
 - Arts & Crafts
 - Technology
 - Education
