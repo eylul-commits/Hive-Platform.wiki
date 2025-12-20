@@ -44,7 +44,7 @@ This document tracks all known bugs and issues identified during system testing.
 ## Medium Priority Issues
 
 ### BUG-003: JWT Token Returns 403 Instead of 401 on Expiry
-- **Test Case:** TC-042
+- **Test Case:** TC-041
 - **Priority:** Medium
 - **Status:** Open
 - **Description:** When using an expired JWT token, the system returns HTTP 403 (Forbidden) instead of the more semantically correct 401 (Unauthorized)
