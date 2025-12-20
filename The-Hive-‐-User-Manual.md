@@ -328,10 +328,10 @@ Ratings build trust and reputation in the community. They help:
 
 After completing a service, rate your partner on **4 criteria** (1-5 stars each):
 
-1. ** Punctuality**: Were they on time?
-2. ** Friendliness**: Were they pleasant to work with?
-3. ** Communicative**: Did they communicate clearly?
-4. ** Preparedness**: Were they ready and organized?
+1. **Punctuality**: Were they on time?
+2. **Friendliness**: Were they pleasant to work with?
+3. **Communicative**: Did they communicate clearly?
+4. **Preparedness**: Were they ready and organized?
 
 Plus:
 - **Written comment** (optional but encouraged)
