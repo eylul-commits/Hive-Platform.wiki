@@ -514,7 +514,7 @@ The **Interactive Map** displays all active offers and requests geographically.
 
 ### 12.3 Map Features
 
-** Service Markers:**
+ **Service Markers:**
 - 🟢 **Green markers**: Offers (services provided)
 - 🔵 **Blue markers**: Requests (services needed)
 
