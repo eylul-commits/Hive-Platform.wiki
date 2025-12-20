@@ -58,6 +58,17 @@ This document tracks all known bugs and issues identified during system testing.
 - **Actual Behavior:** Returns 403 Forbidden
 - **Notes:** Token expiration is currently set to 24 hours, which may need revision
 
+
+### BUG-004: Chat View Switches But Title Doesn't Update
+- **Priority:** Medium
+- **Status:** Open
+- **Description:** When viewing a chat conversation and a new message arrives from a different chat, the chat view switches to show the content but the title (which displays the other user's name and offer title) does not update properly, causing confusion about which conversation is being displayed
+- **Steps to Reproduce:**
+  1. Open a chat conversation with User A
+  2. Receive a new message from User B in a different chat
+  3. Chat view switches to User B's conversation
+  4. Title still shows User A's name and offer title
+- **Expected Behavior:** When the chat view switches, the title should update immediately to reflect the current conversation's user and offer
 ---
 
 ## Issues
