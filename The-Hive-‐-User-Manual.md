@@ -50,7 +50,7 @@
 4. **Submit** the form
 5. **Welcome!** You now have a new account with **3 free TimeBank hours** to get started
 
-> **💡 Tip:** Use a strong password that includes uppercase, lowercase, numbers, and special characters.
+> **Tip:** Use a strong password that includes uppercase, lowercase, numbers, and special characters.
 
 ### 2.2 Login
 
@@ -61,9 +61,9 @@
 ### 2.3 First Steps After Registration
 
 After logging in for the first time, you'll receive:
-- ✅ **3 TimeBank hours** in your account
-- ✅ **Newcomer badge** automatically assigned
-- ✅ Access to all platform features
+- **3 TimeBank hours** in your account
+- **Newcomer badge** automatically assigned
+- Access to all platform features
 
 **Recommended first actions:**
 1. Complete your profile (add bio, location, avatar)
@@ -101,7 +101,7 @@ Your TimeBank balance is displayed in multiple locations:
 
 ### 3.4 Zero Balance Policy
 
-⚠️ **Important:** If your balance reaches 0 hours:
+**Important:** If your balance reaches 0 hours:
 - You **cannot create new Requests** (asking for services)
 - You **can still create Offers** (offering your services)
 - You **can complete existing handshakes**
@@ -136,7 +136,9 @@ Your TimeBank balance is displayed in multiple locations:
    - **Profile Picture**: Click to upload a new image
 4. **Click** "Save Changes"
 
-> **💡 Tip:** A complete profile with a friendly bio and clear picture builds trust and increases engagement!
+> **Note:** To see your profile from other users' perspective, click on your name or avatar on a service card. This view shows your public profile including your services and reviews as others see them.
+
+> **Tip:** A complete profile with a friendly bio and clear picture builds trust and increases engagement!
 
 ---
 
@@ -168,7 +170,7 @@ Your TimeBank balance is displayed in multiple locations:
    - **Images** (optional): Upload photos to showcase your service
 3. **Click** "Create Offer" or "Create Request"
 
-> ⚠️ **Note:** You must have enough TimeBank credits to create a request equal to the duration specified.
+> **Note:** You must have enough TimeBank credits to create a request equal to the duration specified.
 
 ### 5.4 Tags
 
@@ -268,7 +270,7 @@ The **Handshake** is The Hive's unique two-party confirmation system for service
   - View agreed date
   - Continue messaging
 
-**✅ COMPLETED**
+**⚫ COMPLETED**
 - Both parties have submitted ratings
 - TimeBank credits transferred
 - Service is finished
@@ -287,7 +289,7 @@ When you receive a message notification:
 5. **Enter** the agreed service date and time (only Providers can set the time and date)
 6. **Submit** confirmation
 
-> **💡 Tip:** Communicate clearly before confirming! Discuss expectations, timing, and any specific requirements.
+> **Tip:** Communicate clearly before confirming! Discuss expectations, timing, and any specific requirements.
 
 ### 7.4 Canceling a Handshake
 
@@ -491,7 +493,7 @@ Conversations are typically initiated automatically when:
 - No offensive or inappropriate content
 - No personal attacks
 
-> **⚠️ Note:** Inappropriate content can be reported and may result in warnings or account action.
+> **Note:** Inappropriate content can be reported and may result in warnings or account action.
 
 ---
 
@@ -552,13 +554,13 @@ The Admin Panel provides tools for:
 - View user details and activity
 
 **User Actions:**
-- **⚠️ Warn User**: Issue a warning for policy violations
+- **Warn User**: Issue a warning for policy violations
   - User receives notification for a period of time
   - Warning count increases
   - Account status changes to "WARNED"
-- **🚫 Deactivate User**: Temporarily suspend account access
+- **Deactivate User**: Temporarily suspend account access
   - User cannot log in
-- **✅ Activate User**: Restore deactivated account
+- **Activate User**: Restore deactivated account
 
 ### 13.5 Report Management
 
