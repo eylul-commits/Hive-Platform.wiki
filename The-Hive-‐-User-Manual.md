@@ -190,7 +190,7 @@ Tags help users discover your services. Select from predefined tags such as:
 1. Click on "Deactivate" button on the top left of each service in "My Services" tab.
 You can delete a service only if it has no handshakes, or if all handshakes associated with the service are completed or cancelled.
 
-> ** Note:** Service editing can only be done by deleting and recreating.
+> **Note:** Service editing can only be done by deleting and recreating.
 ---
 
 ## 6. Finding Services
