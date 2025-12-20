@@ -2,11 +2,11 @@
 
 This Wiki primarily focuses on our term project, The Hive, while also documenting supporting work such as research on Wikidata and Git, and other learnings that contributed to the project.
 
-## 🤝 About The Hive
+## About The Hive
 
 The Hive is a web-based, open-source platform designed to support the exchange of community-based services through a TimeBank system, where one hour of service equals one credit.
 
-## 🏷️ Label Guide
+## Label Guide
 
 ### **api** (grey)  
 **Working with APIs**  
