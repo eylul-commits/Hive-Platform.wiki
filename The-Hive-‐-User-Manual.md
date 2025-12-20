@@ -473,7 +473,7 @@ Conversations are typically initiated automatically when:
 1. **Click** "New Thread" button
 2. **Enter:**
    - **Title**: Clear, descriptive topic title
-   - **Content**: This is your inital post, write your message or question
+   - **Content**: This is your initial post, write your message or question
 3. **Create Thread**
 
 ### 11.5 Posting in Topics
