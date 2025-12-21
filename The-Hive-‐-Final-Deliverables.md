@@ -1,4 +1,3 @@
-### Links table (from `a` lines 1–19)
 
 | Section | Document | Link |
 |---|---|---|
